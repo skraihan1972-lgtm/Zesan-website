@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Umi Sushi - Fresh Sushi, Made by Hand</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<link rel="stylesheet" href="css/custom.css" type="text/css">
+</head>
+<body>
+	<!-- (e) Visible link to the original template -->
+	<div class="template-credit">
+		🔗 This website was built by modifying this free template:
+		<a href="https://freewebsitetemplates.com/preview/woodworkingwebsitetemplate/index.html" target="_blank">View the original template</a>
+	</div>
+	<div id="header">
+		<div>
+			<div id="logo">
+				<a href="index.html"><img src="images/logo.svg" alt="Umi Sushi logo"></a>
+			</div>
+			<ul id="navigation">
+				<li class="selected">
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="gallery.html">Gallery</a>
+				</li>
+				<li>
+					<a href="blog.html">Blog</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="my-strip">
+		<!-- (a) Welcome message, filled in by JavaScript (bottom of this page) -->
+		<div id="welcomeMsg" class="welcome-box"></div>
+
+		<!-- (d) Animated banner styled by my own CSS (css/custom.css) -->
+		<div class="sushi-banner">🍣 Fresh fish, warm rice, made by hand every day 🍣</div>
+
+		<!-- (c) My own JavaScript function: takes user input -->
+		<div class="sushi-finder">
+			<h2>Find your perfect sushi 🍱</h2>
+			<p>Tell us your name and what you feel like eating, and we will pick a roll for you.</p>
+			<input id="visitorName" type="text" placeholder="Your name">
+			<select id="tastePick">
+				<option value="fish">I love raw fish</option>
+				<option value="cooked">I prefer something cooked</option>
+				<option value="veggie">I want vegetarian</option>
+				<option value="spicy">I like it spicy</option>
+			</select>
+			<button type="button" onclick="findSushi()">Pick my sushi</button>
+			<p id="sushiResult"></p>
+		</div>
+	</div>
+
+	<div id="contents">
+		<div>
+			<div class="body">
+				<div id="adbox">
+					<img src="images/hero-platter.jpg" alt="Chef's sushi platter"> <span class="info"> Chef's Platter <em>¥3,800</em> <a href="gallery.html" class="btn1">View Menu</a> </span>
+					<div class="details">
+						<h1>Fresh Sushi<br> Made by Hand<br> Every Single Day.</h1>
+						<p>
+							At Umi Sushi, every piece is shaped to order from fish we pick up each morning. Sit at the counter, watch the chef work, and taste the difference that a few minutes make.
+						</p>
+					</div>
+				</div>
+				<ul id="featured">
+					<li>
+						<div>
+							<img src="images/nigiri.jpg" alt="Nigiri sushi"> <a href="gallery.html"></a>
+						</div>
+						<div class="details">
+							<h4>Nigiri</h4>
+							<p>
+								A slice of fish on a small bed of seasoned rice. Simple, clean, and the best way to taste the fish itself.
+							</p>
+						</div>
+					</li>
+					<li class="bedroom">
+						<div>
+							<img src="images/rolls.jpg" alt="Sushi rolls"> <a href="gallery.html"></a>
+						</div>
+						<div class="details">
+							<h4>Rolls</h4>
+							<p>
+								Rice and fillings wrapped in crisp nori. Try the salmon avocado roll or our spicy tuna roll.
+							</p>
+						</div>
+					</li>
+					<li class="kitchen">
+						<div>
+							<img src="images/sashimi.jpg" alt="Sashimi plate"> <a href="gallery.html"></a>
+						</div>
+						<div class="details">
+							<h4>Sashimi</h4>
+							<p>
+								Thin slices of the freshest fish, served with wasabi, soy sauce and pickled ginger. No rice needed.
+							</p>
+						</div>
+					</li>
+				</ul>
+				<div class="contact">
+					<p>
+						To reserve a table please call: <b>03-1234-5678</b> Or visit us at: <b>12-3 Umi-dori, Sakura City<br> Japan</b>
+					</p>
+				</div>
+				<div class="blog">
+					<h4>From the Blog</h4>
+					<div>
+						<img src="images/chef-small.png" alt="Our head chef"> <span>December 5, 2026</span>
+						<p>
+							Meet Our Head Chef
+						</p>
+						<a href="blog.html" class="more">Read More</a>
+					</div>
+					<div>
+						<img src="images/fish-market-small.png" alt="Fish market at dawn"> <span>December 2, 2026</span>
+						<p>
+							A Morning at the Fish Market
+						</p>
+						<a href="blog.html" class="more">Read More</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer">
+		<div>
+			<div id="links">
+				<div class="showroom">
+					<h4>Visit Us</h4>
+					<a href="gallery.html"><img src="images/restaurant-interior.png" alt="Inside Umi Sushi"></a>
+					<p>
+						12-3 Umi-dori, Sakura City<br> Japan<br><br> 03-1234-5678<br><br> <a href="mailto:hello@umisushi.example">hello@umisushi.example</a>
+					</p>
+				</div>
+				<div>
+					<h4>Recent Blog Posts</h4>
+					<ul class="posts">
+						<li>
+							<span class="time">Dec 5</span>
+							<p>
+								<a href="blog.html">Meet Our Head Chef</a> Thirty years of practice behind every piece of nigiri.
+							</p>
+						</li>
+						<li>
+							<span class="time">Dec 2</span>
+							<p>
+								<a href="blog.html">A Morning at the Fish Market</a> How we choose the fish that ends up on your plate.
+							</p>
+						</li>
+						<li>
+							<span class="time">Nov 28</span>
+							<p>
+								<a href="blog.html">How to Eat Sushi the Right Way</a> Chopsticks or fingers? Soy sauce on the rice or the fish?
+							</p>
+						</li>
+					</ul>
+				</div>
+				<div>
+					<form action="#" method="post" id="newsletter">
+						<h4>Sushi News</h4>
+						<input type="text" value="Your email address" onBlur="javascript:if(this.value==''){this.value=this.defaultValue;}" onFocus="javascript:if(this.value==this.defaultValue){this.value='';}">
+						<input type="submit" value="Sign up" class="btn2" />
+					</form>
+					<div id="connect">
+						<h4>Opening Hours</h4>
+						<p>
+							Tuesday to Sunday<br> 11:30 - 22:00<br> Closed on Mondays
+						</p>
+					</div>
+				</div>
+			</div>
+			<ul class="navigation">
+				<li>
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="gallery.html">Gallery</a>
+				</li>
+				<li>
+					<a href="blog.html">Blog</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+			<!-- (b) Required footer: my name and ID -->
+			<p id="footnote">
+				© HASAN MD JESAN  — Student ID: 25224015
+			</p>
+		</div>
+	</div>
+
+	<script>
+		// (a) Welcome message: picks a greeting from the visitor's clock
+		var hour = new Date().getHours();
+		var greeting;
+		if (hour < 12) {
+			greeting = "Good morning";
+		} else if (hour < 18) {
+			greeting = "Good afternoon";
+		} else {
+			greeting = "Good evening";
+		}
+		document.getElementById("welcomeMsg").innerHTML =
+			greeting + "! いらっしゃいませ (Irasshaimase) - welcome to Umi Sushi!";
+
+		// (c) My own function: reads the name and taste, then recommends a dish
+		function findSushi() {
+			var name = document.getElementById("visitorName").value.trim();
+			var taste = document.getElementById("tastePick").value;
+			var result = document.getElementById("sushiResult");
+
+			if (name === "") {
+				result.innerHTML = "Please type your name first!";
+				return;
+			}
+
+			var picks = {
+				fish: "the Salmon and Tuna Nigiri set. Pure, fresh fish on rice.",
+				cooked: "the Grilled Eel (unagi) Nigiri. Sweet, warm and rich.",
+				veggie: "the Cucumber and Avocado Roll. Light and crunchy.",
+				spicy: "the Spicy Tuna Roll. It has a real kick!"
+			};
+
+			result.innerHTML = "Hi " + name + "! We recommend " + picks[taste];
+		}
+	</script>
+</body>
+</html>

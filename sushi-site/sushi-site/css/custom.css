@@ -1,0 +1,102 @@
+/* (d) MY OWN CSS - added on top of the template's style.css.
+   This file loads AFTER style.css, so anything here overrides the template. */
+
+/* Changed from the template: page background is now a warm cream color */
+body {
+	background-color: #f4ece1 !important;
+	background-image: none !important;
+}
+
+/* Link to the original template, shown at the very top of the home page */
+.template-credit {
+	text-align: center;
+	background: #e3f2fd;
+	color: #000;
+	padding: 12px;
+	font-size: 16px;
+}
+.template-credit a {
+	color: #0b57d0;
+	font-weight: bold;
+}
+
+/* Wrapper for my own sections on the home page */
+.my-strip {
+	max-width: 960px;
+	margin: 20px auto;
+	padding: 0 15px;
+}
+
+/* Welcome message written by JavaScript */
+.welcome-box {
+	background: #fff8e1;
+	border-left: 6px solid #d32f2f;
+	padding: 15px 20px;
+	font-size: 20px;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+/* New animated banner: it slowly grows and shrinks */
+.sushi-banner {
+	background: linear-gradient(90deg, #d32f2f, #ff7043);
+	color: #fff;
+	padding: 20px;
+	border-radius: 12px;
+	text-align: center;
+	font-size: 24px;
+	font-weight: bold;
+	margin-bottom: 15px;
+	animation: pulse 2s infinite;
+}
+@keyframes pulse {
+	0%, 100% { transform: scale(1); }
+	50% { transform: scale(1.03); }
+}
+
+/* Box for the "find your sushi" tool */
+.sushi-finder {
+	background: #222;
+	color: #fff;
+	padding: 20px;
+	border-radius: 10px;
+}
+.sushi-finder h2 {
+	margin: 0 0 8px 0;
+	color: #ffd54f;
+	font-size: 26px;
+}
+.sushi-finder input,
+.sushi-finder select {
+	padding: 10px;
+	font-size: 16px;
+	border-radius: 6px;
+	border: none;
+	margin: 5px 5px 5px 0;
+}
+.sushi-finder button {
+	padding: 10px 20px;
+	font-size: 16px;
+	border-radius: 6px;
+	border: none;
+	background: #ff7043;
+	color: #fff;
+	cursor: pointer;
+}
+.sushi-finder button:hover {
+	background: #d32f2f;
+}
+#sushiResult {
+	font-size: 19px;
+	color: #ffd54f;
+	min-height: 28px;
+}
+/* Keep photo proportions: crop to fit instead of stretching */
+#adbox img,
+#featured img,
+.blog img,
+.frame img,
+#sidebar img,
+#footer .showroom img {
+	object-fit: cover;
+}
